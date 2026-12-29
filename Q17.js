@@ -3,3 +3,5 @@ function multiply(a, b) {
 }
 
 console.log("Multiplication =", multiply(5, 4));
+
+//multiplication
