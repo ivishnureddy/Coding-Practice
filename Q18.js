@@ -5,3 +5,5 @@ function table(n) {
 }
 
 table(5);
+
+//Multiplication table
