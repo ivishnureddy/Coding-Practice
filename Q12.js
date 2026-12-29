@@ -11,3 +11,6 @@ while (num > 0) {
 }
 
 console.log(sum === original ? "Armstrong" : "Not Armstrong");
+
+
+//Armstrong Number
