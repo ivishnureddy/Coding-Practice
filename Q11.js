@@ -5,3 +5,4 @@ unique.sort((a, b) => b - a);
 
 console.log("Third largest:", unique[2]);
 
+//third largest number
