@@ -5,3 +5,5 @@ function printNumbers(n) {
 }
 
 printNumbers(10);
+
+//  print numbers 1 to 10
