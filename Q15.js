@@ -8,3 +8,6 @@ for (let number of numbers) {
 }
 
 console.log(biggest);
+
+//Biggest number
+
