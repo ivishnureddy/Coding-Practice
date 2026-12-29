@@ -7,3 +7,6 @@ function leapYear(year) {
 }
 
 leapYear(2024);
+
+
+//Leap year
